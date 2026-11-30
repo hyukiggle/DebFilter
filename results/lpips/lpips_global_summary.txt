@@ -1,0 +1,6 @@
+Global LPIPS Score Summary
+===========================
+
+3averaged: 0.195264
+5averaged: 0.450629
+7averaged: 0.442553
