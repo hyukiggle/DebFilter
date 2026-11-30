@@ -2,6 +2,8 @@
 
 **Seung Hyuk Lee, Songkuk Kim** — School of Integrated Technology, Yonsei University
 
+**CVPR Findings 2026** · [[Paper]](https://openaccess.thecvf.com/content/CVPR2026F/papers/Lee_DebFilter_Eradicating_Biases_Stashed_in_Value_CVPRF_2026_paper.pdf)
+
 DebFilter is a lightweight, **training-free** method that mitigates social biases (gender, age) in text-to-image diffusion models at inference time. The model's noise prediction is driven by cross-attention, so DebFilter adds a fixed offset **Δc** to the guidance embedding of the subject token. In practice it edits the subject token's **value** vector in every cross-attention layer, `v_m ← v_m − W_v Δc`. This steers the score landscape toward balanced outputs while keeping the layout, background, and prompt semantics. No data, fine-tuning, or model changes are needed.
 
 ```
